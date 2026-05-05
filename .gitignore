@@ -1,0 +1,15 @@
+# ===== SECRETS =====
+.env
+Frontend/.env
+BackEnd/.env
+
+# ===== NODE =====
+Frontend/node_modules
+Frontend/build
+
+# ===== SPRING BOOT =====
+BackEnd/target
+
+# ===== IDE =====
+.idea/
+*.iml
